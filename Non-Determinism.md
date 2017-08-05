@@ -31,6 +31,18 @@ begin
 end main;
 ```
 
+## Other nondet Functions
+Besides using the prefix `nondet`, a function can also be marked as returning a non-deterministic value as follows:
+```
+function foo return Natural is (0); 
+pragma Annotate (GNAT2goto, Nondet);
+```
+Or 
+```
+function foo return Natural is (0) 
+  with Annotate => (GNAT2goto, Nondet);
+```
+
 ## Null Procedures with out Arguments
 TODO
 
